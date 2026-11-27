@@ -34,7 +34,7 @@ This project documents a simulated cybersecurity incident investigation involvin
 
 ## Deliverable
 
-- [Incident Report — MySQL Extortion](report/Incident-Report-MySQL-Extortion.pdf)
+- [Incident Report — MySQL Extortion](Incident-Report-MySQL-Extortion.pdf)
 
 ## Disclaimer
 
